@@ -1,0 +1,1 @@
+The following are the definition of the strategy configuration:
