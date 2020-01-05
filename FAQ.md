@@ -24,6 +24,26 @@ The supported exchanges are Binance, Bitmex, and Bybit. More exchanges are plann
 
 You may sign-up in [http://www.swingwatcher.com](http://www.swingwatcher.com).
 
+Can I request a trial for Swing Watcher?
+
+How much does Swing Watcher cost?
+
+How do I get help or support?
+
+Do you have paper trading functionality?
+
+**A Tradingview alert has fired but why I cannot see my order in my exchange?**
+Check if there is any error in the log. 
+
+**How does Swing Watcher handles Bitmex overload?**
+Swing Watcher has a feature to retry multiple times.  You can configure the number of retries and delay between retries.
+
+How do I check my Swing Watcher subscription?
+
+How can I extend my Swing Watcher subscription?
+
+
+
 
 
 
