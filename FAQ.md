@@ -1,10 +1,10 @@
 **What is Swing Watcher?**
 
-Swing watcher is a cloud base trading tool that automates order placement to exchanges when triggered by a trading signal (e.g. TradingView).
+Swing watcher is a cloud based trading software that automates order placement to exchanges when triggered by a trading signal (e.g. TradingView).
 
 **Do I need a VPS to run Swing Watcher?**
 
-No. Swing watcher is cloud based and runs 24/7/.
+No. Swing watcher is cloud based which runs 24/7/.
 
 **What TradingView indicator can you use with Swing Watcher?**
 
@@ -22,7 +22,7 @@ The supported exchanges are Binance, Bitmex, and Bybit. More exchanges are plann
 
 **How do I sign-up in Swing Watcher?**
 
-You may sign-up in [http://www.swingwatcher.com](http://www.swingwatcher.com)
+You may sign-up in [http://www.swingwatcher.com](http://www.swingwatcher.com).
 
 
 
