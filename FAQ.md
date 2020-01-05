@@ -21,6 +21,7 @@ The supported exchanges are Binance, Bitmex, and Bybit. More exchanges are plann
 **What are the features of Swing Watcher?**
 
 **How do I sign-up in Swing Watcher?**
+
 You may sign-up in [http://www.swingwatcher.com](http://www.swingwatcher.com)
 
 
