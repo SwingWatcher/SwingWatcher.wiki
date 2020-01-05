@@ -17,3 +17,13 @@ Please see the steps in [Setup TradingView Alert](https://github.com/SwingWatche
 **What are the supported exchanges in Swing Watcher?**
 
 The supported exchanges are Binance, Bitmex, and Bybit. More exchanges are planned to be supported.
+
+**What are the features of Swing Watcher?**
+
+**How do I sign-up in Swing Watcher?**
+
+
+
+
+
+
